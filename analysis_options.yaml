@@ -1,0 +1,17 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    - _flutter_ref/**
+
+plugins:
+  jaspr_lints:
+    version: ^0.7.2
+    diagnostics:
+      prefer_html_components: true
+      sort_children_last: true
+      styles_ordering: true
+
+formatter:
+  page_width: 120
+  trailing_commas: preserve
